@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Premium Coffee Machines</h1>
+        <p>Элитные кофемашины для истинных ценителей кофе</p>
+        <a href="{{ url_for('about') }}" class="btn">Узнать о нас</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Скорость</h3>
+                <p>Приготовление идеального кофе за 30 секунд</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Точность</h3>
+                <p>Точные настройки температуры и помола</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Надежность</h3>
+                <p>Гарантия 5 лет на все модели</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

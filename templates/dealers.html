@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="content">
+    <div class="container">
+        <h1 class="page-title">Портал для дилеров</h1>
+        
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="alert">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form method="post" enctype="multipart/form-data">
+            <h3>Загрузка прайс-листа:</h3>
+            <input type="file" name="price_list" accept=".xlsx,.xls,.pdf,.php,.txt,.py">
+            <input type="submit" value="Загрузить" class="btn">
+        </form>
+
+        <hr>
+        <h3>Загруженные файлы:</h3>
+        <ul>
+            {% for file in files %}
+                <li>{{ file }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="content">
+    <div class="container">
+        <h1 class="page-title">Инструменты администрирования</h1>
+        
+        <form method="post">
+            <input type="hidden" name="password" value="admin123">
+            <h3>Восстановление из бэкапа:</h3>
+            <textarea name="backup_data" placeholder="Base64 данные бэкапа" style="width: 100%; height: 100px;"></textarea>
+            <br>
+            <input type="submit" value="Восстановить" class="btn">
+        </form>
+
+        {% if result %}
+            <div class="result">
+                <h3>Результат:</h3>
+                <pre>{{ result }}</pre>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

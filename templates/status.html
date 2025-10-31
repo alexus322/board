@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="content">
+    <div class="container">
+        <h1 class="page-title">Проверка статуса сервисов</h1>
+        
+        <form method="get">
+            <input type="text" name="url" value="{{ checked_url }}" placeholder="http://example.com" style="width: 300px;">
+            <input type="submit" value="Проверить" class="btn">
+        </form>
+
+        {% if result %}
+            <div class="result">
+                <h3>Результат:</h3>
+                <pre>{{ result }}</pre>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
